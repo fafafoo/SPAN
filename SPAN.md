@@ -185,7 +185,7 @@ analysis\plot_case_studies\run_plot_case_studies.bat
 
 SPAN is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**.
 
-Copyright (c) 2025 SPAN Authors (**Jian Liu, Chunxia Yin, Boyu Liu**)
+Copyright (c) 2026 SPAN Authors (**Jian Liu, Chunxia Yin**)
 
 You are free to use, modify, and distribute this software for **non-commercial purposes**,
 including academic research and education, provided that appropriate credit is given

@@ -1,5 +1,5 @@
 # SPAN: Subgraph Progressive Attention Network for microRNA-disease association prediction
-# Copyright (c) 2025 SPAN Authors
+# Copyright (c) 2026 SPAN Authors
 # Licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 # You may use, modify, and distribute this software for non-commercial purposes only.
 # For commercial use, please contact the authors to obtain a commercial license.
